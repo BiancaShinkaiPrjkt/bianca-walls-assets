@@ -42,6 +42,48 @@
     "category": "Bianca-Project"
   },
   {
+    "id": "bianca_7",
+    "name": "Bianca Arch Dark (No Text)",
+    "thumbnail_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_arch_dark_notext.png",
+    "full_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_arch_dark_notext.png",
+    "category": "Bianca-Project"
+  },
+  {
+    "id": "bianca_8",
+    "name": "Bianca Arch Light (No Text)",
+    "thumbnail_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_arch_light_notext.png",
+    "full_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_arch_light_notext.png",
+    "category": "Bianca-Project"
+  },
+  {
+    "id": "bianca_9",
+    "name": "Bianca Teal Bars Dark (No Text)",
+    "thumbnail_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_bars_dark_notext.png",
+    "full_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_bars_dark_notext.png",
+    "category": "Bianca-Project"
+  },
+  {
+    "id": "bianca_10",
+    "name": "Bianca Teal Bars Light (No Text)",
+    "thumbnail_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_bars_light_notext.png",
+    "full_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_bars_light_notext.png",
+    "category": "Bianca-Project"
+  },
+  {
+    "id": "bianca_11",
+    "name": "Bianca Typography Dark (No Text)",
+    "thumbnail_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_type_dark_notext.png",
+    "full_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_type_dark_notext.png",
+    "category": "Bianca-Project"
+  },
+  {
+    "id": "bianca_12",
+    "name": "Bianca Typography Light (No Text)",
+    "thumbnail_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_type_light_notext.png",
+    "full_url": "https://raw.githubusercontent.com/BiancaShinkaiPrjkt/bianca-walls-assets/septendecim/images/Bianca-Project/bianca_type_light_notext.png",
+    "category": "Bianca-Project"
+  },
+  {
     "id": "1",
     "name": "Emerald Light Shinkai wallpaper",
     "thumbnail_url": "https://cdn.jsdelivr.net/gh/ShinkaiProject/shinkai-walls-assets@heptakaideka/images/Pixel-Walls/emerald_shinkai_light.png",
